@@ -1,0 +1,62 @@
+# Rust / Tauri (mantener Cargo.lock versionado en aplicaciones binarias)
+target/
+src-tauri/target/
+src-tauri/gen/
+**/*.rs.bk
+*.pdb
+
+# Python / FastF1
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+fastf1_cache/
+.fastf1_cache/
+data-pipeline/cache/
+data-pipeline/fastf1_cache/
+data-pipeline/output/
+*.ff1pkl
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Frontend (app/)
+node_modules/
+app/dist/
+app/.vite/
+*.local
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Artefactos de telemetria local generados (si son grandes o temporales)
+*.parquet
+data/local/
+
+# Instaladores y bundles nativos
+*.msi
+*.exe
+*.dmg
+*.app/
+*.AppImage
+*.deb
+*.rpm
+src-tauri/target/release/bundle/
+
+# Variables de entorno y secretos
+.env
+.env.*
+!.env.example
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*.swo

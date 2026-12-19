@@ -1,0 +1,6 @@
+# Dependencias base del pipeline offline de telemetria F1 2026.
+# Las versiones exactas se fijaran (pinning) tras validar el entorno virtual en Fase 1.
+fastf1
+pandas
+numpy
+pyarrow
