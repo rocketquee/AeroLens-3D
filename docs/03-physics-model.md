@@ -1,3 +1,5 @@
+[Español](./03-physics-model.md) | [English](./en/03-physics-model.md)
+
 # 03 — Modelo Físico y Honestidad Científica
 
 > [!WARNING]

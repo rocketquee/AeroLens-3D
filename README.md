@@ -1,3 +1,5 @@
+[Español](./README.md) | [English](./README.en.md)
+
 # AeroLens Desktop
 
 ![Tauri v2](https://img.shields.io/badge/Tauri-v2-24C8D8?style=flat-square&logo=tauri&logoColor=white)
@@ -80,6 +82,7 @@ flowchart LR
 ```text
 AeroLens Desktop/
 ├── README.md
+├── README.en.md
 ├── .gitignore
 ├── docs/
 │   ├── 01-scope.md
@@ -87,7 +90,14 @@ AeroLens Desktop/
 │   ├── 03-physics-model.md
 │   ├── 04-data-schema.md
 │   ├── 05-desktop-packaging.md
-│   └── 06-roadmap.md
+│   ├── 06-roadmap.md
+│   └── en/
+│       ├── 01-scope.md
+│       ├── 02-architecture.md
+│       ├── 03-physics-model.md
+│       ├── 04-data-schema.md
+│       ├── 05-desktop-packaging.md
+│       └── 06-roadmap.md
 ├── data-pipeline/
 │   ├── requirements.txt
 │   └── fetch_telemetry.py

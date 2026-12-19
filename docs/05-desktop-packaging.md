@@ -1,3 +1,5 @@
+[Español](./05-desktop-packaging.md) | [English](./en/05-desktop-packaging.md)
+
 # 05 — Empaquetado de Escritorio y Rendimiento
 
 En **Fase 0**, `src-tauri/` contiene solo `.gitkeep`. La inicialización nativa con Tauri v2 se ejecuta al arrancar la **Fase 2**.

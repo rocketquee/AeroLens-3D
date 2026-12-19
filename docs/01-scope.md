@@ -1,3 +1,5 @@
+[Español](./01-scope.md) | [English](./en/01-scope.md)
+
 # 01 — Alcance y MVP v1.0
 
 **AeroLens Desktop** es una aplicación nativa de escritorio multiplataforma (Windows, macOS y Linux) para inspeccionar telemetría real de la temporada de Fórmula 1 **2026** —reparto 50/50 ICE/eléctrico y aerodinámica activa (modo recta / baja resistencia vs. modo curva / alta carga)— mediante una visualización 3D estilo túnel de viento.
@@ -18,6 +20,7 @@
 | Toggle de aerodinámica activa (`straight` vs. `corner`) y *scrubber* cuadro por cuadro | Física de colisiones, daños, suspensión deformable o térmico de neumáticos |
 | Panel lateral estilo Pit Wall (`Speed`, `RPM`, `Gear`, `Throttle`, `Brake`, `Δt`) | Telemetría interna confidencial (SoC de batería, MGU-K, mapas reales de $C_L$/$C_D$) |
 | Exportación local de reporte resumen de sesión/comparativa (JSON o CSV) | Plugins externos o streaming en vivo desde pista |
+| **Selector dinámico de idioma (`ES \| EN`)** en barra superior (`react-i18next`) | Traducción automática remota o paquetes de idioma en la nube |
 
 > [!WARNING]
 > **Sobre las exclusiones clave:** el proyecto no intenta simular CFD real ni ofrecer servicios en la nube. Su valor de ingeniería reside en el rigor del pipeline local, la honestidad entre datos reales y estimados, y el rendimiento fluido en laptops estándar.
@@ -33,6 +36,7 @@
 | `RF-05` | Alternar entre modo aerodinámico `straight` (baja resistencia) y `corner` (alta carga). | Alta |
 | `RF-06` | Comparar dos vueltas del mismo circuito mostrando `Δt` y trazas alineadas por distancia. | Media |
 | `RF-07` | Exportar un reporte resumen local (datos de vuelta/comparativa y supuestos físicos) a disco. | Media |
+| `RF-08` | Incluir selector dinámico de idioma (`ES \| EN`) en la barra superior con `react-i18next` (`i18n`) para traducir en vivo el panel *Pit Wall*, controles, modos aerodinámicos y avisos de honestidad científica. | Media |
 
 ## Requisitos no funcionales (RNF)
 

@@ -1,3 +1,5 @@
+[Español](./04-data-schema.md) | [English](./en/04-data-schema.md)
+
 # 04 — Esquema de Datos (JSON y Parquet)
 
 Contrato canónico compartido entre `data-pipeline/` (Python), `src-tauri/` (Rust) y `app/` (TypeScript) para una **vuelta muestreada de forma uniforme** en artefactos locales **JSON** y **Parquet**.

@@ -1,3 +1,5 @@
+[Español](./06-roadmap.md) | [English](./en/06-roadmap.md)
+
 # 06 — Roadmap de Desarrollo
 
 > [!NOTE]
@@ -9,8 +11,8 @@
 | :--- | :--- | :--- | :--- |
 | **Fase 0** | Fundación de arquitectura y documentación | `Completada` | Docs `01–06` coherentes sin métricas inventadas; `fetch_telemetry.py` pasa `py_compile` |
 | **Fase 1** | Pipeline de datos F1 2026 (`data-pipeline/`) | `Pendiente` | `.json` y `.parquet` de ≥ 2 pilotos pasan `validate_payload` sin `NaN` + tests unitarios verdes |
-| **Fase 2** | Shell Tauri v2, IPC y escena 3D base | `Pendiente` | `cargo tauri dev` abre ventana nativa, carga sesión local desde caché y el *scrubber* recorre la vuelta |
-| **Fase 3** | Visualización GPU y panel Pit Wall | `Pendiente` | Shaders responden a `speed`/`brake`/`aero_mode` sin re-renders a 60 Hz; etiquetas `Real`/`Estimado` visibles |
+| **Fase 2** | Shell Tauri v2, IPC y escena 3D base | `Pendiente` | `cargo tauri dev` abre ventana nativa, carga sesión local desde caché, selector `ES \| EN` (`i18n`) operativo y *scrubber* recorre la vuelta |
+| **Fase 3** | Visualización GPU y panel Pit Wall | `Pendiente` | Shaders responden a `speed`/`brake`/`aero_mode` sin re-renders a 60 Hz; UI bilingüe `ES \| EN` y etiquetas `Real`/`Estimado` visibles |
 | **Fase 4** | Comparativa (`Δt`), reportes e instaladores | `Pendiente` | Comparativa `Δt` entre 2 vueltas reales, reporte exportado y ≥ 1 instalador `release` auditado en iGPU |
 
 ---
@@ -50,8 +52,9 @@
 - [ ] Implementar comandos Rust IPC con validación estricta (selector nativo, importación JSON/Parquet, listado de caché y carga de vuelta).
 - [ ] Integrar modelo `.glb` ligero en `app/public/models/` con cámara orbital e iluminación apta para iGPU.
 - [ ] Implementar *scrubber* cuadro por cuadro (`play`/`pause`, seek por `t` y `dist`).
+- [ ] Configurar `react-i18next` (`i18n`) con diccionarios locales `es`/`en` y selector dinámico `ES | EN` en la barra superior.
 
-**DoD:** `cargo tauri dev` abre la ventana nativa, importa un archivo real sin servidor web, reabre sesiones desde caché y recorre la vuelta sin errores.
+**DoD:** `cargo tauri dev` abre la ventana nativa, importa un archivo real sin servidor web, reabre sesiones desde caché, alterna `ES | EN` en vivo y recorre la vuelta sin errores.
 
 ## Fase 3 — Visualización aerodinámica en GPU y panel Pit Wall (`Pendiente`)
 
@@ -60,10 +63,10 @@
 - [ ] Escribir shaders GLSL para *streamlines*/partículas instanciadas reactivas a `speed`, `brake` y `aero_mode`.
 - [ ] Añadir mapas de presión relativos normalizados sobre alerones/piso/difusor.
 - [ ] Incorporar toggle de modo aerodinámico activo (`straight` vs. `corner`) con override manual o lectura heurística.
-- [ ] Construir panel lateral estilo Pit Wall (`Speed`, `RPM`, `Gear`, `Throttle`, `Brake`, estado aero) con etiquetas `Real` / `Estimado`.
+- [ ] Construir panel lateral estilo Pit Wall (`Speed`, `RPM`, `Gear`, `Throttle`, `Brake`, estado aero) con etiquetas `Real` / `Estimado` y textos conectados a `react-i18next` (controles, modos aerodinámicos y avisos de honestidad científica).
 - [ ] Implementar perfiles de calidad (`Low`, `Balanced`, `High`) y pausa del render en segundo plano.
 
-**DoD:** respuesta visual inmediata en GPU ante cambios de `speed`, `brake` y `aero_mode` sin re-renders de React a 60 Hz; render en pausa al minimizar la ventana.
+**DoD:** respuesta visual inmediata en GPU ante cambios de `speed`, `brake` y `aero_mode` sin re-renders de React a 60 Hz; cambio en vivo `ES | EN` sin recargar la app; render en pausa al minimizar la ventana.
 
 ## Fase 4 — Modo comparativa (`Δt`), reportes y empaquetado (`Pendiente`)
 

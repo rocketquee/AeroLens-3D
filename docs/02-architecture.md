@@ -1,3 +1,5 @@
+[Español](./02-architecture.md) | [English](./en/02-architecture.md)
+
 # 02 — Arquitectura Técnica
 
 > [!IMPORTANT]
